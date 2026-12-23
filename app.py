@@ -14,7 +14,7 @@ st.set_page_config(
 )
 
 # --- Paths & Metadata ---
-MODEL_PATH = Path(__file__).resolve().parent / "artifacts" / "opslens_ticket_classifier.joblib"
+MODEL_PATH = Path(__file__).resolve().parent / "opslens_ticket_classifier.joblib"
 
 TEAM_META = {
     "application": {
